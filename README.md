@@ -162,9 +162,9 @@ Avg Ride Distance = AVERAGE(ola_bookings[Ride_Distance])
 
 ## 🙋‍♂️ Author
 
-**[Your Name]**
-📧 [your.email@example.com]
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [Portfolio](https://yourportfolio.com)
+ADITYA PANDEY
+📧 [aditya091103@gmail.com]
+🔗 [LinkedIn](www.linkedin.com/in/aditya-pandey-4863303b1) 
 
 ---
 
